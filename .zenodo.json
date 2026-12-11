@@ -1,0 +1,15 @@
+{
+  "title": "Quasar: USENIX Security artifact",
+  "description": "Quasar CPU and CUDA implementation, reproducibility scripts, security parameter ledgers, and experimental data for the USENIX Security artifact.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Jia, Yuhao"},
+    {"name": "Li, Zhe"},
+    {"name": "Xing, Chaoping"},
+    {"name": "Yao, Yizhou"},
+    {"name": "Yuan, Chen"}
+  ],
+  "keywords": ["polynomial commitments", "quasi-abelian codes", "CUDA", "reproducibility"]
+}

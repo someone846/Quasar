@@ -1,0 +1,8 @@
+experiment,scheme,field,log_n,status,block_reason,log
+pcs_m127,ERA,Mersenne127,20,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,
+pcs_m127,ERA,Mersenne127,22,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,
+pcs_m127,ERA,Mersenne127,24,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,
+pcs_m127,ERA,Mersenne127,26,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,
+pcs_m127,ERA,Mersenne127,28,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,
+pcs_m127,Quasar-GPU,Mersenne127,30,oom,The resident rate-half codeword alone exceeds device VRAM,quasar_gpu_k30_t32_31784d8f.log
+pcs_m127,ERA,Mersenne127,30,blocked,Extrapolated matched geometry; requires per-size ERA code/rate/distance calibration,

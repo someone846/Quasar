@@ -1,0 +1,9 @@
+mode,log_n,run_id,status,reason,log
+quasar_gpu,30,quasar_gpu_k30_t32_31784d8f,oom,The resident rate-half codeword alone exceeds device VRAM,quasar_gpu_k30_t32_31784d8f.log
+quasar_gpu_managed,30,quasar_gpu_managed_k30_t32_c6245397,failed,"InvalidPcsOpen(""cudaMemcpy(output, comm.batch_columns, count * comm.rows * sizeof(M127Mont), cudaMemcpyDeviceToHost): an illegal memory access was encountered"")",quasar_gpu_managed_k30_t32_c6245397.log
+quasar_gpu_managed,30,quasar_gpu_managed_k30_t32_c0ae9289,oom,device commitment allocation: out of memory,quasar_gpu_managed_k30_t32_c0ae9289.log
+tensorzkp,28,tensorzkp_k28_t32_a305d730,gpu_memory_busy,"insufficient free GPU memory: need approximately 20376513648, free 15824912384",tensorzkp_k28_t32_a305d730.log
+tensorzkp,30,tensorzkp_k30_t32_a305d730,oom,The resident rate-half codeword alone exceeds device VRAM,tensorzkp_k30_t32_a305d730.log
+tensorzkp,30,tensorzkp_managed_k30_t32_26baf61f,superseded,"The original GPU staging repeatedly migrated the same systematic pages. The replacement stages a tiled host transpose, then uses the same GPU encoder and proof parameters.",tensorzkp_managed_k30_t32_26baf61f.log
+tensorzkp,30,tensorzkp_managed_host_k30_t32_c0329c29,superseded,No sample completed after more than seven minutes of GPU work in the host-staged run. The replacement keeps sparse encoding resident in 32-row GPU tiles.,tensorzkp_managed_host_k30_t32_c0329c29.log
+tensorzkp,30,tensorzkp_managed_tiles_k30_t32_01759470,superseded,"After tiled encoding, the full managed allocation still caused prolonged GPU paging and no measured sample. The replacement streams resident columns for hashing and row combination as well.",tensorzkp_managed_tiles_k30_t32_01759470.log

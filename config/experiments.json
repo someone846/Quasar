@@ -1,0 +1,808 @@
+{
+  "d3-cpu": {
+    "22": {
+      "binary": "quasar_d3",
+      "cpus": "32-63",
+      "args": [
+        "22",
+        "8",
+        "443",
+        "514",
+        "32",
+        "3",
+        "7d99c751564170d80e8a628023787611a3e193c6413bf52f7ad6f1db34e6203b"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "f9c08c700ec81d36f98c79b0470413f4d60e7ec744e2f6a3403c1377e4519209"
+    },
+    "24": {
+      "binary": "quasar_d3",
+      "cpus": "32-63",
+      "args": [
+        "24",
+        "8",
+        "454",
+        "538",
+        "32",
+        "3",
+        "d00c05a4bf7f02e92ad1182102455f2cac7170f74af53c82656a218c75ad47cc"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "f9c08c700ec81d36f98c79b0470413f4d60e7ec744e2f6a3403c1377e4519209"
+    },
+    "26": {
+      "binary": "quasar_d3",
+      "cpus": "32-63",
+      "args": [
+        "26",
+        "8",
+        "464",
+        "564",
+        "32",
+        "3",
+        "bac010dedc6ca6a826337828cff29b4a080a6efb659a8ad6f93843114dcdff22"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "f9c08c700ec81d36f98c79b0470413f4d60e7ec744e2f6a3403c1377e4519209"
+    },
+    "28": {
+      "binary": "quasar_d3",
+      "cpus": "32-63",
+      "args": [
+        "28",
+        "8",
+        "474",
+        "592",
+        "32",
+        "3",
+        "ebb87f3475f9bdd8b9d4c9946b40ebeb2f0fee416d19c9c88c74d809d77d5758"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "f9c08c700ec81d36f98c79b0470413f4d60e7ec744e2f6a3403c1377e4519209"
+    }
+  },
+  "d3-gpu": {
+    "20": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "64",
+        "20",
+        "8",
+        "425",
+        "492",
+        "32",
+        "3",
+        "35120acb9532f04c5db01352ab315bdcabe5fa354373cf03b071db0c5caebc1c"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    },
+    "22": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "64",
+        "22",
+        "8",
+        "443",
+        "514",
+        "32",
+        "3",
+        "65f679ee9ffdf2b388e59c9bb301cb5f9e0b61a5853f9d26ec3930e7eb20e8ab"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    },
+    "24": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "64",
+        "24",
+        "8",
+        "454",
+        "538",
+        "32",
+        "3",
+        "be73e3500e678b4821376a6d87090a887b0761f5ea3c627d8c9a83b6d1326662"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    },
+    "26": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "64",
+        "26",
+        "8",
+        "464",
+        "564",
+        "32",
+        "3",
+        "a23504577d1b93635da34ffe75bd2b290f116188c3c84e1b09ea5b34af06d239"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    },
+    "28": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "64",
+        "28",
+        "8",
+        "474",
+        "592",
+        "32",
+        "3",
+        "3d9486078cd1a322211b45140da819d6fddcfd776644dad39c87c97de8ce473a"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    },
+    "30": {
+      "binary": "quasar_d3",
+      "cpus": "0-31",
+      "args": [
+        "--gpu",
+        "16",
+        "30",
+        "8",
+        "485",
+        "625",
+        "32",
+        "3",
+        "e8e207c04a63ed3734fa7e58446de4b6e50f9c2dd770ff44a1020fb1213b1fd5"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1",
+        "QUASAR_MANAGED_CODEWORD": "1"
+      },
+      "recorded_binary_sha256": "33d3493c2ea1755d3909e6fe95fd60f965ec02585d8116bd1e39d7dc3bd89758"
+    }
+  },
+  "opening-cpu": {
+    "20": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "20",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "438,1,446,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "22": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "22",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "447,1,475,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "24": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "24",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "456,1,508,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "26": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "26",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "465,1,706,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "28": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "28",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "475,1,770,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "30": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "cpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "30",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "485,1,838,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "c6245397f2c91fa97e8d627c4d3672d5a8852928789d4aa26c8126a0fc987a52"
+    }
+  },
+  "opening-gpu": {
+    "20": {
+      "binary": "quasar_gpu",
+      "cpus": "64-95",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "20",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "438,1,446,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "22": {
+      "binary": "quasar_gpu",
+      "cpus": "64-95",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "22",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "447,1,475,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "24": {
+      "binary": "quasar_gpu",
+      "cpus": "64-95",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "24",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "456,1,508,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "26": {
+      "binary": "quasar_gpu",
+      "cpus": "64-95",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "26",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "465,1,706,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "28": {
+      "binary": "quasar_gpu",
+      "cpus": "64-95",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "28",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "475,1,770,0",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1"
+      },
+      "recorded_binary_sha256": "a0855e74f185024d3d144499d1a4d5c9afb7c3b6240168bfd99ccde5544fb6e7"
+    },
+    "30": {
+      "binary": "quasar_gpu",
+      "cpus": "96-127",
+      "args": [
+        "--backend",
+        "gpu",
+        "--opening",
+        "dp23",
+        "--total-k",
+        "30",
+        "--log-rows",
+        "8",
+        "--threads",
+        "32",
+        "--warmups",
+        "1",
+        "--samples",
+        "3",
+        "--explicit-parameters",
+        "485,1,838,0",
+        "--gpu-batch-rows",
+        "16",
+        "--output"
+      ],
+      "env": {
+        "QUASAR_PROFILE_OPEN": "1",
+        "QUASAR_MANAGED_CODEWORD": "1"
+      },
+      "recorded_binary_sha256": "c0ae92891801afb4d41da6c1ed1d132cbf6d2448f4af7c5d1cf8c4026f99c1d5"
+    }
+  },
+  "matmul": {
+    "24": {
+      "binary": "matmul_bench",
+      "cpus": "32-63",
+      "args": [
+        "--k",
+        "24",
+        "--square-inner",
+        "--samples",
+        "4",
+        "--threads",
+        "32",
+        "--quasar-profile",
+        "17:434:541,24:465:716",
+        "--quasar-log-rows",
+        "8",
+        "--output"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "0a96e29cdc9f40ac960e91cfe0063a603637e762d78bb66deb7b4581eab67c9f"
+    },
+    "28": {
+      "binary": "matmul_bench",
+      "cpus": "32-63",
+      "args": [
+        "--k",
+        "28",
+        "--square-inner",
+        "--samples",
+        "4",
+        "--threads",
+        "32",
+        "--quasar-profile",
+        "19:443:584,28:485:909",
+        "--quasar-log-rows",
+        "8",
+        "--output"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "0a96e29cdc9f40ac960e91cfe0063a603637e762d78bb66deb7b4581eab67c9f"
+    },
+    "30": {
+      "binary": "matmul_bench",
+      "cpus": "32-63",
+      "args": [
+        "--k",
+        "30",
+        "--square-inner",
+        "--samples",
+        "4",
+        "--threads",
+        "32",
+        "--quasar-profile",
+        "20:447:607,30:498:1009",
+        "--quasar-log-rows",
+        "8",
+        "--output"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "0a96e29cdc9f40ac960e91cfe0063a603637e762d78bb66deb7b4581eab67c9f"
+    }
+  },
+  "qa": {
+    "12-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "12"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "14-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "14"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "16-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "16"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "18-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "18"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "20-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "20"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "22-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "22"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "24-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "24"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "25-gpu": {
+      "binary": "qa_gpu_shepherding",
+      "cpus": "0-31",
+      "args": [
+        "25"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "afdb73ee070ae5f1efbd64d23241ca359333f93c77ceecb15cc320583d5ee13c",
+      "csv_stdout": true
+    },
+    "12-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "12",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "14-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "14",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "16-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "16",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "18-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "18",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "20-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "20",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "22-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "22",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "24-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "24",
+        "--threads",
+        "1,8",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    },
+    "25-cpu": {
+      "binary": "qa_cpu_scaling",
+      "cpus": "0-31",
+      "args": [
+        "--log-n",
+        "25",
+        "--threads",
+        "1,8,32",
+        "--warmups",
+        "1",
+        "--repetitions",
+        "3",
+        "--profiles",
+        "3",
+        "--output-prefix"
+      ],
+      "env": {},
+      "recorded_binary_sha256": "6f6e1acbfdae90023fbe20398e18480cc032c4dc3a846fd25bf699038748b28c"
+    }
+  }
+}

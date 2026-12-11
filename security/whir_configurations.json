@@ -1,0 +1,356 @@
+[
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "log_n": 20,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125
+    ],
+    "regime": "Unique",
+    "security_bits": 106.24959981538402,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  },
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "log_n": 22,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125
+    ],
+    "regime": "Unique",
+    "security_bits": 106.24959981538402,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  },
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "log_n": 24,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125,
+      1.52587890625e-05
+    ],
+    "regime": "Unique",
+    "security_bits": 106.24959981538402,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  },
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "log_n": 26,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      1.000000000671804,
+      0.0,
+      6.718039458064595e-10,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125,
+      1.52587890625e-05
+    ],
+    "regime": "Unique",
+    "security_bits": 106.0,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  },
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      0
+    ],
+    "log_n": 28,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      3.000000000671804,
+      0.0,
+      2.000000000671804,
+      0.0,
+      1.000000000671804,
+      0.0,
+      6.718039458064595e-10,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125,
+      1.52587890625e-05,
+      1.9073486328125e-06
+    ],
+    "regime": "Unique",
+    "security_bits": 106.0,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  },
+  {
+    "challenge_field": "Goldilocks^2",
+    "field": "Goldilocks",
+    "folding": [
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      2
+    ],
+    "log_n": 30,
+    "ood": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "oracle_field": "Goldilocks^2",
+    "pow_bits": [
+      5.000000000671804,
+      0.0,
+      4.000000000671804,
+      0.0,
+      3.000000000671804,
+      0.0,
+      2.000000000671804,
+      0.0,
+      1.000000000671804,
+      0.0,
+      6.718039458064595e-10,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "queries": [
+      256,
+      117,
+      108,
+      107,
+      107,
+      107,
+      107
+    ],
+    "rates": [
+      0.5,
+      0.0625,
+      0.0078125,
+      0.0009765625,
+      0.0001220703125,
+      1.52587890625e-05,
+      1.9073486328125e-06
+    ],
+    "regime": "Unique",
+    "security_bits": 106.0,
+    "security_model": "WHIR round-by-round",
+    "threads": 32,
+    "within_pow_budget": true
+  }
+]
