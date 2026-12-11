@@ -38,7 +38,7 @@ Both smoke commands should report 49,984 opening bytes. The CUDA command checks 
 
 ## Reproduce the manuscript tables
 
-Run `python3 scripts/render_tables.py` to produce LaTeX, CSV and notes under `out/tables/`. The renderer uses the formal samples for each selected profile. Missing measurements are blank. [Table reconciliation](docs/manuscript-audit.md) records two manuscript rounding discrepancies, the actual sample counts, and the security scope of each comparison.
+Run `python3 scripts/render_tables.py` to produce LaTeX, CSV and notes under `out/tables/`. The renderer uses the formal samples for each selected profile. Missing measurements are blank. The [evaluation audit](docs/manuscript-audit.md) documents the sample counts, timing boundaries, and security scope for each comparison.
 
 | Manuscript table | Archived input in `data/raw/` | Rerun from this checkout |
 | --- | --- | --- |

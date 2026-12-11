@@ -44,4 +44,4 @@ plonkish/target/release/qa_gpu_shepherding 12 > out/validation/qa-gpu-smoke.csv
 | Archived results and security ledgers | Table regeneration matched all checked-in generated files. Both D3 security ledgers regenerated without changes. |
 | Release-content review | Tracked files were checked for token and key formats, absolute private paths, symlinks, submodules, proof blobs, and binaries. Third-party source notices accompany the retained files. Baseline records contain benchmark measurements. |
 
-The full-size sweeps and baseline implementations were not run as part of the release validation. The generator uses the archived raw data for the manuscript measurements. [Manuscript reconciliation](manuscript-audit.md)
+The full-size sweeps and baseline implementations were not run as part of the release validation. The generator uses the archived raw data for the manuscript measurements. [Evaluation audit](manuscript-audit.md)

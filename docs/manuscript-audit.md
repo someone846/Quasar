@@ -18,18 +18,9 @@ In D3, an online packed RFC commitment is fixed before selector challenges. QA c
 
 The [D3 ledgers](../security/) retain integer distances and radii, each RFC layer, the separate bad-setup charges, and the batch, folding, QA column, and path error terms. The public sample seeds permit replay of the experiment. The distance guarantee covers the ideal setup distribution. The measurements have no calibrated concrete ROM bit count.
 
-## Evaluation reconciliation
+## Evaluation profiles
 
-Each rendered group contains **three formal samples**. The quoted manuscript text says five measured runs, which is inconsistent with these logs. All Quasar D3 groups have one additional verified warm-up. The archived CPU ERA replay and matrix benchmark also use one verified warm-up plus three formal samples. Use the sample counts in the raw files for the archived baselines.
-
-The renderer uses the mean from the original samples prior to unit conversion and rounding. The four tables match the supplied evaluation section apart from these two CPU cells:
-
-| Cell | Supplied TeX | From archived samples |
-| --- | ---: | ---: |
-| QAPCS $k=24$, Eval in seconds | 0.057 | 0.056, from 56.4975197 ms |
-| WHIR $k=28$, proof in KiB | 640.0 | 639.9, from 639.9453125 KiB of opening payload |
-
-For the second cell, 640.0 is the rounding of opening **plus** the 32 B commitment. The CPU PCS table uses the opening payload throughout. This release keeps the unrounded measurements and reports the values generated consistently from those payloads.
+Each rendered group contains three formal samples. All Quasar D3 groups, the archived CPU ERA replay, and the matrix benchmark also include one verified warm-up. The renderer averages the original measurements before unit conversion and rounding. The CPU PCS table reports opening payloads excluding the public commitment.
 
 The CPU ERA row measures the author's revised **generic Interleaved IOPP**, over secp256k1 scalar with fourfold repetition, at an initial rate below 1/4. It uses 836, 836, 836 and 816 draws at $k=22,24,26,28$. The 100-bit query model assumes the external numerical distance. These are the ERA 32-thread rerun measurements. The archived 8/16-thread run is kept for provenance. A complete ERA code-switching PCS with a terminal folding PCS has a different transcript and budget.
 
